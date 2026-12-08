@@ -1,0 +1,16 @@
+{
+  "name": "mf-tsconfig-paths-order-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "check": "node check.mjs"
+  },
+  "dependencies": {
+    "pkg-core": "file:./vendor/pkg-core-1.0.0.tgz"
+  },
+  "devDependencies": {
+    "@module-federation/vite": "1.25.4",
+    "vite": "8.4.0"
+  }
+}
